@@ -24,6 +24,12 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 You can read everything in your browser. Open [PROMPTS.md](PROMPTS.md) and use the copy button on any prompt. For a local copy, use **Code > Download ZIP** on GitHub. The exercises work with fictional inputs. When you switch to your own setup, remove secret values and private details before sharing a screenshot or settings excerpt.
 
+## Workshop prerequisites
+
+- **Follow along in the room.** Everything you need is on the slides. The main exercises use fictional examples and require no installs, paid accounts, API keys, or coding.
+- **Try it on your own setup.** Bring a laptop with a chat assistant or editor you already use. Pick one approved connector and one harmless task, such as reading a public page. Use the [fictional setup](PRACTICE.md) if you cannot access connector settings.
+- **Try the optional infographic.** Use the [written connector audit](PROMPTS.md#1-audit-visible-connectors) for the core exercise. The image step requires Codex CLI and access to the OpenAI Images API model named in the deck. You can follow along with the example on screen.
+
 ## The five-minute check
 
 ![Access, evidence, and the off switch](assets/three-questions.jpg)
