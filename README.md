@@ -1,6 +1,6 @@
 # Before You Give AI the Keys
 
-![Before You Give AI the Keys workshop companion from Prompt Advisers](assets/workshop-cover.jpg)
+[![Before You Give AI the Keys workshop companion from Prompt Advisers](assets/workshop-cover.jpg)](https://www.promptadvisers.com/)
 
 A self-check kit for anyone who connects an AI assistant to work tools. Start with one job your team already does and one connector it already uses. By the end, you should be able to say what the assistant can do, point to proof of what it did, and show who can turn it off.
 
@@ -12,7 +12,7 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 **Working on a real setup?** [Find the controls for your app](FIND-THE-CONTROLS.md).
 
-**Found a real key?** [Open the response card](KEY-EXPOSED.md) or [download the one-page PDF](assets/key-exposed-response-card.pdf).
+**Found an exposed key?** [Open the response card](KEY-EXPOSED.md) or [download the one-page PDF](assets/key-exposed-response-card.pdf).
 
 | If you have | Do this | Leave with |
 | --- | --- | --- |
@@ -103,8 +103,15 @@ Work through the [worksheet](SELF-CHECK.md) together. Give each unknown an owner
 
 ## Contact
 
-**Mark Kashef**, founder of Prompt Advisers
+**Mark Kashef**, founder of [Prompt Advisers](https://www.promptadvisers.com/)
 
-[mark@promptadvisers.com](mailto:mark@promptadvisers.com) · [Prompt Advisers](https://www.promptadvisers.com/) · [Contact](https://www.promptadvisers.com/contact)
+<p>
+  <a href="https://www.promptadvisers.com/training"><img src="assets/prompt-advisers/team-training.png" width="172" height="44" alt="Team training at Prompt Advisers"></a>
+  <a href="https://www.promptadvisers.com/consulting"><img src="assets/prompt-advisers/ai-consulting.png" width="172" height="44" alt="AI consulting at Prompt Advisers"></a>
+  <a href="https://www.promptadvisers.com/security"><img src="assets/prompt-advisers/security-reviews.png" width="172" height="44" alt="Security reviews at Prompt Advisers"></a>
+  <a href="https://www.promptadvisers.com/contact"><img src="assets/prompt-advisers/contact.png" width="172" height="44" alt="Contact the team at Prompt Advisers"></a>
+</p>
+
+[mark@promptadvisers.com](mailto:mark@promptadvisers.com)
 
 You’re welcome to copy and adapt the prompts for your own work. If you send a question or file, leave out keys, client data, and screenshots of private accounts.
