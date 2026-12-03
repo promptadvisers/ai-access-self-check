@@ -119,3 +119,5 @@ Work through the [worksheet](SELF-CHECK.md) together. Give each unknown an owner
 [mark@promptadvisers.com](mailto:mark@promptadvisers.com)
 
 You’re welcome to copy and adapt the prompts for your own work. If you send a question or file, leave out keys, client data, and screenshots of private accounts.
+
+[Try Lockpick](https://lockpick.app/) on a site, repository, or skill you’re authorized to review.
