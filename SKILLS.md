@@ -1,6 +1,6 @@
 # Check a skill before you install it
 
-This is the bonus section from [slides 66 to 72](assets/workshop-slides.pdf). Use the steps when you find a new skill for making slides, cleaning a spreadsheet, or doing another task in an AI assistant.
+This is the bonus section from [printed slides 66 to 72](assets/workshop-slides.pdf) (PDF pages 68 to 74). Use the steps when you find a new skill for making slides, cleaning a spreadsheet, or doing another task in an AI assistant.
 
 ## Read the label and the instructions
 

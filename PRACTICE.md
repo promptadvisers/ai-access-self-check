@@ -2,7 +2,7 @@
 
 ## Three exercises you can do from your seat
 
-Use paper, the notes app on your phone, or a chat assistant you already have. Write an answer before opening each answer key. The [slide deck](assets/workshop-slides.pdf) has the exercises on slides 19, 23, and 59, with each answer on the next slide.
+Use paper, the notes app on your phone, or a chat assistant you already have. Write an answer before opening each answer key. The [slide deck](assets/workshop-slides.pdf) has the exercises on printed slides 19, 23, and 59 (PDF pages 21, 25, and 61), with each answer on the next slide.
 
 ### 1. Choose what you’d approve
 
