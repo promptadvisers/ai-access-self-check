@@ -8,7 +8,7 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 ## Start here
 
-**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf) or jump to the [plain-English OWASP guide](OWASP.md). The appendix starts on slide 65.
+**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). The [skill-safety bonus](SKILLS.md) starts on slide 60, and the [plain-English OWASP appendix](OWASP.md) starts on slide 72.
 
 **First time here?** [Try a complete fictional setup](PRACTICE.md). One copy-and-paste prompt covers permissions, activity, and a key left in a chat. The worked answer is right below it.
 
@@ -99,7 +99,7 @@ Work through the [worksheet](SELF-CHECK.md) together. Give each unknown an owner
 
 ## What’s in the kit
 
-- [Full workshop slides (PDF)](assets/workshop-slides.pdf), including the optional payment example and the [OWASP appendix](OWASP.md).
+- [Full workshop slides (PDF)](assets/workshop-slides.pdf), including the [skill-safety bonus](SKILLS.md), optional payment example, and the [OWASP appendix](OWASP.md).
 
 - [Copy-and-paste prompts](PROMPTS.md) for the connector audit, Codex CLI image follow-up, before-and-after comparison, credential map, permission check, and saved chat. Includes the optional payment example.
 - [Demo inputs and worked answers](EXAMPLES.md) so you can practice without access to the presenter’s workspace.
