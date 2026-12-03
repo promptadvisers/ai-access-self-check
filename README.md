@@ -8,6 +8,12 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 ## Start here
 
+**First time here?** [Try a complete fictional setup](PRACTICE.md). One copy-and-paste prompt covers permissions, activity, and a key left in a chat. The worked answer is right below it.
+
+**Working on a real setup?** [Find the controls for your app](FIND-THE-CONTROLS.md).
+
+**Found a real key?** [Open the response card](KEY-EXPOSED.md) or [download the one-page PDF](assets/key-exposed-response-card.pdf).
+
 | If you have | Do this | Leave with |
 | --- | --- | --- |
 | 5 minutes | [Pick one assistant and answer three questions](#the-five-minute-check) | A quick picture of who can do what |
@@ -34,12 +40,12 @@ Use a specific job, such as reading the heading on one public webpage. **What ca
 
 | Where to look | What it tells you | What to do with it |
 | --- | --- | --- |
-| Assistant’s connector settings | Visible tools and the assistant’s approval rules | Look for actions that can write, send, run, or delete. Check which ask for approval. |
+| Assistant’s connector settings | Visible tools and the assistant’s approval rules | Look for actions that can write, send, run, or delete. Check whether the tool setting and current permission mode require a human click. |
 | Provider account settings | The connected account and its grant, where the provider shows it | Verify which account and permissions you actually granted. |
 | Activity or run history | The actions recorded for a specific run | Expand the relevant action, then inspect its request and result. |
 | Provider’s key or connected-app settings | The control that can revoke access | Make sure someone on your team can reach it. |
 
-Paste the [connector inventory prompt](PROMPTS.md#1-audit-visible-connectors) into a fresh conversation. Compare its output with the settings screen. A model can summarize the descriptions it sees. Confirm the account, provider grant, and anything it marked unknown yourself.
+Paste the [connector inventory prompt](PROMPTS.md#1-audit-visible-connectors) into a fresh conversation. Compare its output with the settings screen. A model can summarize the descriptions it sees. Confirm the account, provider grant, and anything it marked unknown yourself. [Where to look in your app](FIND-THE-CONTROLS.md).
 
 Want to catch changes next week? Save a sanitized list of tool names and repeat the [before-and-after check](PROMPTS.md#3-compare-two-tool-lists). Match names as well as totals. If a tool that sends messages appeared, find out whether your workflow needs it.
 
@@ -77,7 +83,7 @@ If you find a real exposed key:
 2. **Replace it where still needed.** Use a narrow permission, update the app’s approved secret storage, and validate one harmless action. Check the provider’s status or logs to confirm the old credential is disabled.
 3. **Trace the saved copies.** Check the conversation, exports, shared locations, and affected repository history where applicable. Follow your team’s incident and retention process for handling those copies.
 
-Try the [saved-chat prompt](PROMPTS.md#8-practice-with-a-fictional-saved-chat) with the [fictional excerpt](EXAMPLES.md#demo-4-a-key-in-a-saved-chat). If the key reached a public or shared Git repository, follow GitHub’s remediation guide after turning it off. [Removing sensitive data from Git history](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
+Keep the [response card](KEY-EXPOSED.md) handy. Try the [saved-chat prompt](PROMPTS.md#8-practice-with-a-fictional-saved-chat) with the [fictional excerpt](EXAMPLES.md#demo-4-a-key-in-a-saved-chat). If the key reached a public or shared Git repository, follow GitHub’s remediation guide after turning it off. [Removing sensitive data from Git history](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)
 
 ## Bring it to your team
 

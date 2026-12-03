@@ -47,7 +47,7 @@ The screen says Needs approval for all three groups.
 It shows neither the individual tools nor any account access.
 ```
 
-**Expected:** The job calls for one read. **Needs approval** tells you when the assistant asks. Check whether the specific page-fetch tool is available and check the actual provider account and grant separately. If you already have the public page open, you can paste the heading or the relevant excerpt without adding a connection.
+**Expected:** The job calls for one read. **Needs approval** is the tool’s setting. Check the active permission mode to see whether a person would be asked. Check whether the specific page-fetch tool is available and verify the actual provider account and grant separately. [Claude’s permission modes](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) If you already have the public page open, you can paste the heading or the relevant excerpt without adding a connection.
 
 ## Demo 4: A key in a saved chat
 

@@ -43,6 +43,16 @@ Use **unknown** for anything you cannot verify. For each unknown, write who will
 - Who can update the affected tool and confirm one harmless read?
 - What is the team’s policy for chat, file, and repository cleanup?
 
+## Before it runs without you
+
+- [ ] I can describe the smallest task this workflow needs to do.
+- [ ] The account and allowed actions match that task.
+- [ ] I can show one harmless test and the action record it produced.
+- [ ] I checked which actions require a human decision in the active permission mode.
+- [ ] Someone owns changes to the workflow and can show me where to stop it.
+
+For a background or scheduled workflow, locate the controls to pause future runs and stop an active run. Find the separate control to revoke its access if needed. Rehearse those steps with a demo workflow. If an item above is still unknown, assign an owner and a date before relying on it.
+
 ## Say it in three lines
 
 1. It can read or change ________.
