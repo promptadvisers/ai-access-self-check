@@ -8,7 +8,7 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 ## Start here
 
-**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). The [skill-safety bonus](SKILLS.md) starts on slide 60, and the [plain-English OWASP appendix](OWASP.md) starts on slide 72.
+**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). The [skill-safety bonus](SKILLS.md) starts on slide 60 (PDF page 61), and the [plain-English OWASP appendix](OWASP.md) starts on slide 72 (PDF page 73).
 
 **First time here?** [Try a complete fictional setup](PRACTICE.md). One copy-and-paste prompt covers permissions, activity, and a key left in a chat. The worked answer is right below it.
 

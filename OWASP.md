@@ -1,6 +1,6 @@
 # The OWASP appendix in plain English
 
-[Open the workshop slides (PDF)](assets/workshop-slides.pdf). The OWASP appendix starts on slide 72.
+[Open the workshop slides (PDF)](assets/workshop-slides.pdf). The OWASP appendix starts on slide 72 (PDF page 73).
 
 OWASP is the Open Worldwide Application Security Project. These are workshop applications of selected recommendations from its 2026 guides. Pick one assistant you already use and work through the questions with its owner. The source links go to the original recommendations. [OWASP’s 2026 agent guide](https://genai.owasp.org/top-10-for-agentic-applications-2026/) · [OWASP’s 2026 language model guide](https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/README.md)
 
