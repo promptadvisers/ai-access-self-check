@@ -8,7 +8,7 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 ## Start here
 
-**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). The [skill-safety bonus](SKILLS.md) starts on slide 60 (PDF page 61), and the [plain-English OWASP appendix](OWASP.md) starts on slide 72 (PDF page 73).
+**From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). Exercises start on slides 19, 23, and 59, with an answer on the next slide. The [skill-safety bonus](SKILLS.md) starts on slide 66, and the [plain-English OWASP appendix](OWASP.md) starts on slide 78.
 
 **First time here?** [Do the three workshop exercises](PRACTICE.md#three-exercises-you-can-do-from-your-seat). You can use paper or a chat assistant. Each exercise has an answer you can reveal when you’re ready.
 
