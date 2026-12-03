@@ -1,5 +1,60 @@
 # Try the workshop without connecting anything
 
+## Three exercises you can do from your seat
+
+Use paper, the notes app on your phone, or a chat assistant you already have. The examples below contain everything you need. Write an answer before opening each answer key.
+
+### 1. Choose what you’d approve
+
+Your assistant has one job: read the heading on a public help page.
+
+| Yesterday | Today |
+| --- | --- |
+| Search, Read | Search, Read, Send |
+
+**Your turn.** Which action appeared? Which one would you approve for this job?
+
+<details>
+<summary>Check your answer</summary>
+
+**Send** appeared. **Read** is enough. When you try this in your own app, open its connector permissions and check which actions are available and when the app asks you to approve them.
+
+</details>
+
+### 2. Check what actually ran
+
+This is the record of one assistant run:
+
+| Request | Result |
+| --- | --- |
+| Read `https://example.com/` | Heading: “Example Domain” |
+
+**Your turn.** Write down the address it read, what it got back, and whether the record shows a message being sent.
+
+<details>
+<summary>Check your answer</summary>
+
+The request shows one read of `example.com`. The response shows “Example Domain.” This record shows one read. To check your own assistant, open a past run and expand a tool call to look at its request and result.
+
+</details>
+
+### 3. Find the off switch
+
+A coworker says, “I pasted my Demo Pages API key into a support chat and exported that chat.”
+
+**Your turn.** What do you turn off first? Which service can do that? Where might copies still be saved?
+
+<details>
+<summary>Check your answer</summary>
+
+Revoke the key in **Demo Pages**, the fictional service that issued it. Both the chat and its export might hold a copy. Follow your team’s policy for handling those copies. [Key exposure response card](KEY-EXPOSED.md)
+
+</details>
+
+**Take it back to work.** Pick one workflow and complete this sentence. “It needs to ___. I check what ran in ___. ___ can turn it off in ___.”
+
+## Try all three with an assistant
+
 Start a regular chat in whichever assistant you use. Paste the whole block. It contains both the instructions and a fictional setup. This exercise takes about five minutes and works without a connector, vault, API key, or downloads.
 
 ```text

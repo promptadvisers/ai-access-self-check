@@ -10,7 +10,7 @@ From Mark Kashef’s **ODSC AI for Work Summit** workshop. The examples use Clau
 
 **From the workshop?** [Download the full slide deck (PDF)](assets/workshop-slides.pdf). The [skill-safety bonus](SKILLS.md) starts on slide 60 (PDF page 61), and the [plain-English OWASP appendix](OWASP.md) starts on slide 72 (PDF page 73).
 
-**First time here?** [Try a complete fictional setup](PRACTICE.md). One copy-and-paste prompt covers permissions, activity, and a key left in a chat. The worked answer is right below it.
+**First time here?** [Do the three workshop exercises](PRACTICE.md#three-exercises-you-can-do-from-your-seat). You can use paper or a chat assistant. Each exercise has an answer you can reveal when you’re ready.
 
 **Working on a real setup?** [Find the controls for your app](FIND-THE-CONTROLS.md).
 
